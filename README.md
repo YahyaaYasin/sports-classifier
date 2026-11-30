@@ -1,4 +1,4 @@
-# Sport Classifier from Survey Responses
+# Sports Classifier
 
 A machine learning project that predicts which sport (**Baseball**, **Basketball**, or **Soccer**) a survey response describes, using a mix of numeric ratings, multiple-choice answers, and free text. Three model families were built and tuned under one leak-free evaluation protocol. The final model is a small neural network written from scratch in NumPy, which reached **92% accuracy** on held-out students.
 
@@ -49,7 +49,7 @@ Requires Python 3.10 or later.
 
 ```bash
 git clone <this-repo-url>
-cd csc311-sport-classifier
+cd sports-classifier
 pip install numpy pandas
 
 cd network
