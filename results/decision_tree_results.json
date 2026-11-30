@@ -1,0 +1,112 @@
+{
+  "model": "decision_tree",
+  "best_params": {
+    "max_depth": 8,
+    "min_samples_split": 20,
+    "min_samples_leaf": 5
+  },
+  "grid": {
+    "max_depth": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "min_samples_split": [
+      2,
+      5,
+      10,
+      20
+    ],
+    "min_samples_leaf": [
+      5,
+      10,
+      20
+    ]
+  },
+  "depth_extended": true,
+  "tie_break": "higher mean macro-F1, then smaller max_depth, then larger min_samples_leaf, then larger min_samples_split",
+  "why_these_ranges": "522 training rows (about 418 per fold). log2(522) is about 9, so depths past the high single digits can isolate individual rows unless the leaf minimum stops them. A leaf of 1 would memorize one answer; leaves of 5 to 20 rows are about 1 to 5 percent of a fold. Depth 2 is a near-stump baseline. If the best depth were 8, depths 10 and 12 would be added.",
+  "parameter_count": 47,
+  "cv": {
+    "fold_macro_f1": [
+      0.8107482196858843,
+      0.8748435935935935,
+      0.7996151996151997,
+      0.8075010979358807,
+      0.8242395285873547
+    ],
+    "fold_accuracy": [
+      0.8095238095238095,
+      0.8761904761904762,
+      0.8,
+      0.8095238095238095,
+      0.8235294117647058
+    ],
+    "fold_best_epoch": null,
+    "mean_macro_f1": 0.8233895278835824,
+    "std_macro_f1": 0.026928449428259307,
+    "mean_accuracy": 0.8237535014005601
+  },
+  "val_confirmation": {
+    "macro_f1": 0.787575259989053,
+    "accuracy": 0.7873563218390804,
+    "confusion_matrix": [
+      [
+        46,
+        5,
+        7
+      ],
+      [
+        8,
+        47,
+        3
+      ],
+      [
+        8,
+        6,
+        44
+      ]
+    ],
+    "used_for_selection": false
+  },
+  "oof_confusion_matrix": {
+    "labels": [
+      "Baseball",
+      "Basketball",
+      "Soccer"
+    ],
+    "matrix": [
+      [
+        147,
+        12,
+        15
+      ],
+      [
+        19,
+        151,
+        4
+      ],
+      [
+        22,
+        20,
+        132
+      ]
+    ]
+  },
+  "training_setup": {
+    "estimator": "sklearn.tree.DecisionTreeClassifier",
+    "criterion": "entropy (information gain)",
+    "random_state": 311,
+    "learning_rate": null,
+    "early_stopping": null,
+    "folds": "5-fold GroupKFold by id on the 174 training students, preprocessing refit inside each fold",
+    "refit": "features and tree refit on all 174 training students; validation students scored once",
+    "refit_depth": 8,
+    "refit_leaves": 24,
+    "n_features_refit": 385
+  },
+  "artifact": "project_report/artifacts/decision_tree_train_refit.json"
+}

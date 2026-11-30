@@ -1,0 +1,2 @@
+n_parsed,median_dollars,mean_dollars,skew_dollars,skew_log1p,q1,q3,iqr,upper_fence,n_above_fence
+495,100.0,228.7111111111111,11.372523666660705,-1.1283823749782227,50.0,200.0,150.0,425.0,53

@@ -1,0 +1,13 @@
+# Private survey data: never commit
+data/*.csv
+!data/sample_synthetic.csv
+splits/
+artifacts/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,9 @@
+# Prediction (network/pred.py) needs only numpy and pandas.
+numpy>=1.24
+pandas>=2.0
+
+# Training, exploration, and the notebook.
+scikit-learn>=1.3
+scipy>=1.10
+matplotlib>=3.7
+jupyter

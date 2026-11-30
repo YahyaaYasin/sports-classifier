@@ -1,0 +1,73 @@
+feature,sport,option,count,n_sport,rate
+where,Baseball,at home or nearby,21,174,0.1206896551724138
+where,Baseball,community recreation facility,83,174,0.47701149425287354
+where,Baseball,indoor facility,40,174,0.22988505747126436
+where,Baseball,others,9,174,0.05172413793103448
+where,Baseball,outdoor public space,150,174,0.8620689655172413
+where,Baseball,private sports facility,98,174,0.5632183908045977
+where,Baseball,school or university facility,131,174,0.7528735632183908
+where,Baseball,__missing__,3,174,0.017241379310344827
+where,Basketball,at home or nearby,108,174,0.6206896551724138
+where,Basketball,community recreation facility,151,174,0.867816091954023
+where,Basketball,indoor facility,165,174,0.9482758620689655
+where,Basketball,others,18,174,0.10344827586206896
+where,Basketball,outdoor public space,153,174,0.8793103448275862
+where,Basketball,private sports facility,137,174,0.7873563218390804
+where,Basketball,school or university facility,161,174,0.9252873563218391
+where,Basketball,__missing__,3,174,0.017241379310344827
+where,Soccer,at home or nearby,86,174,0.4942528735632184
+where,Soccer,community recreation facility,132,174,0.7586206896551724
+where,Soccer,indoor facility,111,174,0.6379310344827587
+where,Soccer,others,32,174,0.1839080459770115
+where,Soccer,outdoor public space,166,174,0.9540229885057471
+where,Soccer,private sports facility,121,174,0.6954022988505747
+where,Soccer,school or university facility,153,174,0.8793103448275862
+where,Soccer,__missing__,1,174,0.005747126436781609
+seasons,Baseball,fall,124,174,0.7126436781609196
+seasons,Baseball,spring,129,174,0.7413793103448276
+seasons,Baseball,summer,162,174,0.9310344827586207
+seasons,Baseball,winter,8,174,0.04597701149425287
+seasons,Baseball,__missing__,3,174,0.017241379310344827
+seasons,Basketball,fall,153,174,0.8793103448275862
+seasons,Basketball,spring,146,174,0.8390804597701149
+seasons,Basketball,summer,161,174,0.9252873563218391
+seasons,Basketball,winter,102,174,0.5862068965517241
+seasons,Basketball,__missing__,3,174,0.017241379310344827
+seasons,Soccer,fall,118,174,0.6781609195402298
+seasons,Soccer,spring,123,174,0.7068965517241379
+seasons,Soccer,summer,162,174,0.9310344827586207
+seasons,Soccer,winter,10,174,0.05747126436781609
+seasons,Soccer,__missing__,1,174,0.005747126436781609
+music,Baseball,classical or jazz,11,174,0.06321839080459771
+music,Baseball,country,53,174,0.3045977011494253
+music,Baseball,electronic or dance,26,174,0.14942528735632185
+music,Baseball,folk or traditional,20,174,0.11494252873563218
+music,Baseball,hip-hop or rap,38,174,0.21839080459770116
+music,Baseball,latin,6,174,0.034482758620689655
+music,Baseball,no particular type,54,174,0.3103448275862069
+music,Baseball,other,3,174,0.017241379310344827
+music,Baseball,pop,63,174,0.3620689655172414
+music,Baseball,rock,36,174,0.20689655172413793
+music,Baseball,__missing__,3,174,0.017241379310344827
+music,Basketball,classical or jazz,3,174,0.017241379310344827
+music,Basketball,country,5,174,0.028735632183908046
+music,Basketball,electronic or dance,30,174,0.1724137931034483
+music,Basketball,folk or traditional,2,174,0.011494252873563218
+music,Basketball,hip-hop or rap,147,174,0.8448275862068966
+music,Basketball,no particular type,12,174,0.06896551724137931
+music,Basketball,other,4,174,0.022988505747126436
+music,Basketball,pop,85,174,0.4885057471264368
+music,Basketball,rock,49,174,0.28160919540229884
+music,Basketball,__missing__,3,174,0.017241379310344827
+music,Soccer,classical or jazz,3,174,0.017241379310344827
+music,Soccer,country,7,174,0.040229885057471264
+music,Soccer,electronic or dance,66,174,0.3793103448275862
+music,Soccer,folk or traditional,4,174,0.022988505747126436
+music,Soccer,hip-hop or rap,65,174,0.3735632183908046
+music,Soccer,latin,75,174,0.43103448275862066
+music,Soccer,no particular type,26,174,0.14942528735632185
+music,Soccer,other,6,174,0.034482758620689655
+music,Soccer,pop,75,174,0.43103448275862066
+music,Soccer,rock,37,174,0.21264367816091953
+music,Soccer,__missing__,1,174,0.005747126436781609
+music,Basketball,latin,0,174,0.0

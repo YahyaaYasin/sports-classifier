@@ -1,0 +1,13 @@
+feature,type,question,blank_count,n_rows,distribution
+ease,numeric,"How easy do you think it would be for someone with no prior experience to start playing this sport recreationally? Rate it on a scale from 0 to 10, where 0 means extremely difficult and 10 means extremely easy.",7,522,"mean 5.49, median 5.00, min 0, max 10"
+strategy,ordinal,Success in this sport depends heavily on strategy and planning.,8,522,most common answer: agree
+injury,ordinal,Players must be comfortable with a high risk of injury.,7,522,most common answer: agree
+brilliance,ordinal,Individual brilliance can outweigh teamwork in this sport.,8,522,most common answer: agree
+where,multi-select,Where might you play this sport?,7,522,outdoor public space 469; school or university facility 445; community recreation facility 366
+seasons,multi-select,During which seasons would you be most likely to play this sport recreationally in Toronto?,7,522,summer 485; spring 398; fall 395
+music,multi-select,What types of music do you most associate with this sport?,7,522,hip-hop or rap 250; pop 223; electronic or dance 122
+food,free text,What foods and drinks do you associate with watching this sport in the place or culture you know best?,11,522,beer 95; hot dogs 61; pizza 48
+colour,free text,What colour do you associate with this sport?,7,522,blue 110; orange 89; red 89
+song,free text,Which song do you associate with this sport?,36,522,waka waka 35; take me out to the ball game 26; none 24
+feeling,free text,How do you feel when you watch this sport?,8,522,excited 122; bored 42; neutral 19
+payment,numeric,How much would you be willing to pay for a decent seat at a professional competition of this sport?,7,522,"parsed median $100, skew 11.37, log1p skew -1.13"

@@ -1,0 +1,101 @@
+feature,sport,rank,answer,count,n_sport
+food,Baseball,1,hot dogs,37,174
+food,Baseball,2,beer,26,174
+food,Baseball,3,popcorn,24,174
+food,Baseball,4,hotdogs,13,174
+food,Baseball,5,hot dog,12,174
+food,Baseball,6,peanuts,12,174
+food,Baseball,7,coke,11,174
+food,Baseball,8,hotdog,11,174
+food,Baseball,9,soda,11,174
+food,Baseball,10,nachos,10,174
+food,Basketball,1,pizza,24,174
+food,Basketball,2,popcorn,18,174
+food,Basketball,3,fries,17,174
+food,Basketball,4,beer,15,174
+food,Basketball,5,nachos,15,174
+food,Basketball,6,chicken wings,13,174
+food,Basketball,7,coke,12,174
+food,Basketball,8,hot dogs,12,174
+food,Basketball,9,soda,11,174
+food,Basketball,10,chips,9,174
+food,Soccer,1,beer,54,174
+food,Soccer,2,chips,19,174
+food,Soccer,3,pizza,19,174
+food,Soccer,4,soda,13,174
+food,Soccer,5,hot dogs,12,174
+food,Soccer,6,coke,11,174
+food,Soccer,7,fries,11,174
+food,Soccer,8,burgers,8,174
+food,Soccer,9,nachos,6,174
+food,Soccer,10,popcorn,6,174
+colour,Baseball,1,blue,78,174
+colour,Baseball,2,white,40,174
+colour,Baseball,3,red,19,174
+colour,Baseball,4,brown,13,174
+colour,Baseball,5,green,9,174
+colour,Baseball,6,blue.,3,174
+colour,Baseball,7,orange,3,174
+colour,Basketball,1,orange,85,174
+colour,Basketball,2,red,45,174
+colour,Basketball,3,brown,10,174
+colour,Basketball,4,black,8,174
+colour,Basketball,5,yellow,8,174
+colour,Basketball,6,blue,5,174
+colour,Basketball,7,orange.,5,174
+colour,Basketball,8,purple,5,174
+colour,Soccer,1,green,76,174
+colour,Soccer,2,blue,27,174
+colour,Soccer,3,red,25,174
+colour,Soccer,4,white,25,174
+colour,Soccer,5,black,11,174
+colour,Soccer,6,yellow,11,174
+colour,Soccer,7,black and white,6,174
+colour,Soccer,8,blue and red,3,174
+song,Baseball,1,take me out to the ball game,26,174
+song,Baseball,2,none,14,174
+song,Baseball,3,centerfield,5,174
+song,Baseball,4,no particular song,5,174
+song,Baseball,5,ok [a team in this sport],5,174
+song,Basketball,1,none,8,174
+song,Basketball,2,no particular song,4,174
+song,Basketball,3,remember the name,4,174
+song,Basketball,4,see you again,4,174
+song,Soccer,1,waka waka,35,174
+song,Soccer,2,waka waka by shakira,11,174
+song,Soccer,3,waka waka (this time for africa),8,174
+song,Soccer,4,waka waka - shakira,8,174
+song,Soccer,5,waka waka (this time for africa) by shakira,5,174
+song,Soccer,6,love me again - john newman,3,174
+song,Soccer,7,the cup of life,3,174
+song,Soccer,8,waka waka (this time for africa) - shakira,3,174
+song,Soccer,9,waving flag,3,174
+feeling,Baseball,1,bored,31,174
+feeling,Baseball,2,excited,14,174
+feeling,Baseball,3,neutral,9,174
+feeling,Baseball,4,confused,7,174
+feeling,Baseball,5,boring,5,174
+feeling,Baseball,6,relaxed,5,174
+feeling,Baseball,7,happy,4,174
+feeling,Baseball,8,nothing,4,174
+feeling,Baseball,9,nervous,3,174
+feeling,Basketball,1,excited,57,174
+feeling,Basketball,2,bored,6,174
+feeling,Basketball,3,happy,6,174
+feeling,Basketball,4,neutral,5,174
+feeling,Basketball,5,energetic,4,174
+feeling,Basketball,6,energized,4,174
+feeling,Basketball,7,interested,4,174
+feeling,Basketball,8,entertained,3,174
+feeling,Basketball,9,good,3,174
+feeling,Basketball,10,hyped,3,174
+feeling,Soccer,1,excited,51,174
+feeling,Soccer,2,anxious,5,174
+feeling,Soccer,3,bored,5,174
+feeling,Soccer,4,neutral,5,174
+feeling,Soccer,5,exciting,4,174
+feeling,Soccer,6,happy,4,174
+feeling,Soccer,7,anticipation,3,174
+feeling,Soccer,8,energetic,3,174
+feeling,Soccer,9,energized,3,174
+feeling,Soccer,10,excitement,3,174

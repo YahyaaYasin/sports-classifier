@@ -1,0 +1,64 @@
+feature,sport,answer,score,count
+strategy,Baseball,strongly disagree,1.0,1
+strategy,Baseball,disagree,2.0,32
+strategy,Baseball,neutral,3.0,52
+strategy,Baseball,agree,4.0,56
+strategy,Baseball,strongly agree,5.0,30
+strategy,Baseball,[missing],,3
+strategy,Baseball,[unmapped],,0
+strategy,Basketball,strongly disagree,1.0,1
+strategy,Basketball,disagree,2.0,8
+strategy,Basketball,neutral,3.0,35
+strategy,Basketball,agree,4.0,95
+strategy,Basketball,strongly agree,5.0,31
+strategy,Basketball,[missing],,4
+strategy,Basketball,[unmapped],,0
+strategy,Soccer,strongly disagree,1.0,2
+strategy,Soccer,disagree,2.0,15
+strategy,Soccer,neutral,3.0,21
+strategy,Soccer,agree,4.0,102
+strategy,Soccer,strongly agree,5.0,33
+strategy,Soccer,[missing],,1
+strategy,Soccer,[unmapped],,0
+injury,Baseball,strongly disagree,1.0,11
+injury,Baseball,disagree,2.0,52
+injury,Baseball,neutral,3.0,61
+injury,Baseball,agree,4.0,38
+injury,Baseball,strongly agree,5.0,9
+injury,Baseball,[missing],,3
+injury,Baseball,[unmapped],,0
+injury,Basketball,strongly disagree,1.0,3
+injury,Basketball,disagree,2.0,19
+injury,Basketball,neutral,3.0,40
+injury,Basketball,agree,4.0,77
+injury,Basketball,strongly agree,5.0,32
+injury,Basketball,[missing],,3
+injury,Basketball,[unmapped],,0
+injury,Soccer,strongly disagree,1.0,2
+injury,Soccer,disagree,2.0,20
+injury,Soccer,neutral,3.0,39
+injury,Soccer,agree,4.0,76
+injury,Soccer,strongly agree,5.0,36
+injury,Soccer,[missing],,1
+injury,Soccer,[unmapped],,0
+brilliance,Baseball,strongly disagree,1.0,5
+brilliance,Baseball,disagree,2.0,20
+brilliance,Baseball,neutral,3.0,32
+brilliance,Baseball,agree,4.0,70
+brilliance,Baseball,strongly agree,5.0,44
+brilliance,Baseball,[missing],,3
+brilliance,Baseball,[unmapped],,0
+brilliance,Basketball,strongly disagree,1.0,4
+brilliance,Basketball,disagree,2.0,24
+brilliance,Basketball,neutral,3.0,35
+brilliance,Basketball,agree,4.0,80
+brilliance,Basketball,strongly agree,5.0,27
+brilliance,Basketball,[missing],,4
+brilliance,Basketball,[unmapped],,0
+brilliance,Soccer,strongly disagree,1.0,14
+brilliance,Soccer,disagree,2.0,54
+brilliance,Soccer,neutral,3.0,46
+brilliance,Soccer,agree,4.0,46
+brilliance,Soccer,strongly agree,5.0,13
+brilliance,Soccer,[missing],,1
+brilliance,Soccer,[unmapped],,0

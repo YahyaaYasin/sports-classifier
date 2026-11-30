@@ -1,0 +1,190 @@
+{
+  "model": "softmax",
+  "best_params": {
+    "lr0": 0.5,
+    "l2": 0.01
+  },
+  "grid": {
+    "lr0": [
+      0.05,
+      0.1,
+      0.5
+    ],
+    "l2": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ]
+  },
+  "tie_break": "higher mean macro-F1, then larger l2, then smaller lr0",
+  "l2_boundary_check": {
+    "reason": "chosen l2 is the smallest grid value; smaller penalties scored at the chosen lr0 for the report, not used to select",
+    "used_for_selection": false,
+    "rows": [
+      {
+        "lr0": 0.5,
+        "l2": 0.0,
+        "mean_macro_f1": 0.8920266926795698,
+        "std_macro_f1": 0.02514925245395035,
+        "fold_best_epoch": [
+          14,
+          36,
+          17,
+          22,
+          20
+        ]
+      },
+      {
+        "lr0": 0.5,
+        "l2": 0.001,
+        "mean_macro_f1": 0.8906643191211862,
+        "std_macro_f1": 0.03255535227437858,
+        "fold_best_epoch": [
+          14,
+          36,
+          17,
+          20,
+          7
+        ]
+      },
+      {
+        "lr0": 0.5,
+        "l2": 0.003,
+        "mean_macro_f1": 0.888610013696705,
+        "std_macro_f1": 0.026720105640179913,
+        "fold_best_epoch": [
+          14,
+          13,
+          17,
+          20,
+          7
+        ]
+      }
+    ]
+  },
+  "lr0_boundary_check": {
+    "reason": "chosen lr0 is the largest grid value; larger rates were scored at the chosen L2 for the report, not used to select",
+    "used_for_selection": false,
+    "why_not_selected": "Above 0.5 the per-fold stopping epoch becomes erratic, so cross-validation flatters these rates: each fold restores its own best weights, but the refit trains a fixed epoch count with no early stopping and cannot reproduce them. Compare the spread of fold_best_epoch against the chosen setting.",
+    "rows": [
+      {
+        "lr0": 1.0,
+        "l2": 0.01,
+        "mean_macro_f1": 0.8870545565020864,
+        "std_macro_f1": 0.023345916585458374,
+        "fold_best_epoch": [
+          14,
+          5,
+          17,
+          7,
+          4
+        ],
+        "epoch_spread": 13
+      },
+      {
+        "lr0": 2.0,
+        "l2": 0.01,
+        "mean_macro_f1": 0.8980535255452606,
+        "std_macro_f1": 0.026223439495425212,
+        "fold_best_epoch": [
+          16,
+          4,
+          15,
+          20,
+          4
+        ],
+        "epoch_spread": 16
+      }
+    ]
+  },
+  "why_these_ranges": "The matrix has about 385 columns for 522 training rows, so the feature count is on the order of the row count. L2 spans 0.01 to 10 so that strong penalties are available for that regime. The learning rates span an order of magnitude; with standardized numeric columns and L2-normalized TF-IDF blocks, 0.05 to 0.5 covers slow to aggressive SGD steps, and early stopping guards the aggressive end.",
+  "parameter_count": 1158,
+  "cv": {
+    "fold_macro_f1": [
+      0.8761729799084361,
+      0.9326599326599326,
+      0.8760680766251309,
+      0.9050306198946559,
+      0.8540106951871658
+    ],
+    "fold_accuracy": [
+      0.8761904761904762,
+      0.9333333333333333,
+      0.8761904761904762,
+      0.9047619047619048,
+      0.8529411764705882
+    ],
+    "fold_best_epoch": [
+      14,
+      14,
+      17,
+      4,
+      7
+    ],
+    "mean_macro_f1": 0.8887884608550642,
+    "std_macro_f1": 0.027272569691599968,
+    "mean_accuracy": 0.8886834733893558
+  },
+  "val_confirmation": {
+    "macro_f1": 0.890248512857705,
+    "accuracy": 0.8908045977011494,
+    "confusion_matrix": [
+      [
+        56,
+        2,
+        0
+      ],
+      [
+        2,
+        51,
+        5
+      ],
+      [
+        8,
+        2,
+        48
+      ]
+    ],
+    "used_for_selection": false
+  },
+  "oof_confusion_matrix": {
+    "labels": [
+      "Baseball",
+      "Basketball",
+      "Soccer"
+    ],
+    "matrix": [
+      [
+        157,
+        6,
+        11
+      ],
+      [
+        10,
+        159,
+        5
+      ],
+      [
+        18,
+        8,
+        148
+      ]
+    ]
+  },
+  "training_setup": {
+    "implementation": "numpy, project_report/src/softmax.py",
+    "loss": "mean cross-entropy + (l2 / 2) * ||W||^2 on weights, not the bias",
+    "optimizer": "mini-batch SGD",
+    "batch_size": 32,
+    "learning_rate_schedule": "lr_epoch = lr0 / (1 + 0.01 * (epoch - 1)), epochs counted from 1",
+    "max_epochs": 200,
+    "early_stopping": "held-out fold loss, patience 10, restore best weights",
+    "initialization": "weights normal(0, 0.01), bias 0, numpy default_rng(311)",
+    "shuffle": "rows permuted every epoch with the same generator",
+    "refit": "features refit on all 174 training students; trained for the median of the five folds' best epochs, rounded half up; no early stopping; validation students scored once",
+    "refit_epochs": 14,
+    "n_features_refit": 385
+  },
+  "artifact": "project_report/artifacts/softmax_train_refit.json"
+}

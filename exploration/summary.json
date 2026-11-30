@@ -1,0 +1,64 @@
+{
+  "n_rows": 522,
+  "n_students": 174,
+  "class_counts": {
+    "Baseball": 174,
+    "Basketball": 174,
+    "Soccer": 174
+  },
+  "ease_by_sport": [
+    {
+      "sport": "Baseball",
+      "n": 171,
+      "n_missing": 3,
+      "mean": 4.049707602339181,
+      "median": 4.0
+    },
+    {
+      "sport": "Basketball",
+      "n": 171,
+      "n_missing": 3,
+      "mean": 6.146198830409356,
+      "median": 6.0
+    },
+    {
+      "sport": "Soccer",
+      "n": 173,
+      "n_missing": 1,
+      "mean": 6.257225433526012,
+      "median": 7.0
+    }
+  ],
+  "payment": {
+    "n_parsed": 495,
+    "median_dollars": 100.0,
+    "mean_dollars": 228.7111111111111,
+    "skew_dollars": 11.372523666660705,
+    "skew_log1p": -1.1283823749782227,
+    "q1": 50.0,
+    "q3": 200.0,
+    "iqr": 150.0,
+    "upper_fence": 425.0,
+    "n_above_fence": 53
+  },
+  "payment_status": {
+    "ambiguous": 2,
+    "ambiguous / unparseable": 18,
+    "explicit refusal / zero": 14,
+    "missing": 7,
+    "range midpoint": 32,
+    "single amount": 446,
+    "written amount": 3
+  },
+  "song_missing_chi_square": {
+    "chi2": 6.6234567901234565,
+    "dof": 2,
+    "p_value": 0.0364531138912272,
+    "present_baseball": 159,
+    "missing_baseball": 15,
+    "present_basketball": 158,
+    "missing_basketball": 16,
+    "present_soccer": 169,
+    "missing_soccer": 5
+  }
+}

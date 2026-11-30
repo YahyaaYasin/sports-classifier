@@ -1,0 +1,2362 @@
+{
+  "split_seed": 311,
+  "train_seed": 42,
+  "classes": [
+    "Baseball",
+    "Basketball",
+    "Soccer"
+  ],
+  "split_students": {
+    "train": 174,
+    "validation": 58,
+    "test": 58
+  },
+  "n_features": 1843,
+  "experiments": [
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.2,
+        "lr": 0.0005,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 24,
+      "val_loss": 0.30001917481422424,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.8793103448275862,
+        "macro_f1": 0.8792526470460018,
+        "per_class_f1": {
+          "Baseball": 0.8739495798319327,
+          "Basketball": 0.896551724137931,
+          "Soccer": 0.8672566371681416
+        },
+        "confusion": [
+          [
+            52,
+            3,
+            3
+          ],
+          [
+            3,
+            52,
+            3
+          ],
+          [
+            6,
+            3,
+            49
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.2,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 35,
+      "val_loss": 0.3009829819202423,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.867816091954023,
+        "macro_f1": 0.8677887490985402,
+        "per_class_f1": {
+          "Baseball": 0.864406779661017,
+          "Basketball": 0.8793103448275863,
+          "Soccer": 0.8596491228070176
+        },
+        "confusion": [
+          [
+            51,
+            4,
+            3
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            6,
+            3,
+            49
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.2,
+        "lr": 0.001,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 11,
+      "val_loss": 0.2977893650531769,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.8735632183908046,
+        "macro_f1": 0.8735055206092203,
+        "per_class_f1": {
+          "Baseball": 0.8739495798319327,
+          "Basketball": 0.8793103448275863,
+          "Soccer": 0.8672566371681416
+        },
+        "confusion": [
+          [
+            52,
+            4,
+            2
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            6,
+            3,
+            49
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.2,
+        "lr": 0.001,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 16,
+      "val_loss": 0.299005389213562,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.8735632183908046,
+        "macro_f1": 0.8735814838756015,
+        "per_class_f1": {
+          "Baseball": 0.8739495798319327,
+          "Basketball": 0.8717948717948718,
+          "Soccer": 0.875
+        },
+        "confusion": [
+          [
+            52,
+            5,
+            1
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            6,
+            3,
+            49
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.2,
+        "lr": 0.002,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 5,
+      "val_loss": 0.2902488112449646,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.8908045977011494,
+        "macro_f1": 0.8907393760746745,
+        "per_class_f1": {
+          "Baseball": 0.8983050847457628,
+          "Basketball": 0.8869565217391304,
+          "Soccer": 0.8869565217391304
+        },
+        "confusion": [
+          [
+            53,
+            4,
+            1
+          ],
+          [
+            2,
+            51,
+            5
+          ],
+          [
+            5,
+            2,
+            51
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.2,
+        "lr": 0.002,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 9,
+      "val_loss": 0.2924845814704895,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.8735632183908046,
+        "macro_f1": 0.8735942420152947,
+        "per_class_f1": {
+          "Baseball": 0.8717948717948718,
+          "Basketball": 0.8717948717948718,
+          "Soccer": 0.8771929824561403
+        },
+        "confusion": [
+          [
+            51,
+            5,
+            2
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            5,
+            3,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.2,
+        "lr": 0.005,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 3,
+      "val_loss": 0.3034871518611908,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.8735632183908046,
+        "macro_f1": 0.8735692598931258,
+        "per_class_f1": {
+          "Baseball": 0.8739495798319327,
+          "Basketball": 0.8771929824561403,
+          "Soccer": 0.8695652173913043
+        },
+        "confusion": [
+          [
+            52,
+            4,
+            2
+          ],
+          [
+            3,
+            50,
+            5
+          ],
+          [
+            6,
+            2,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.2,
+        "lr": 0.005,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 3,
+      "val_loss": 0.2960653305053711,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.8850574712643678,
+        "macro_f1": 0.8850519184852018,
+        "per_class_f1": {
+          "Baseball": 0.8793103448275863,
+          "Basketball": 0.888888888888889,
+          "Soccer": 0.8869565217391304
+        },
+        "confusion": [
+          [
+            51,
+            5,
+            2
+          ],
+          [
+            2,
+            52,
+            4
+          ],
+          [
+            5,
+            2,
+            51
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.4,
+        "lr": 0.0005,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 35,
+      "val_loss": 0.29923194646835327,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.8735632183908046,
+        "macro_f1": 0.8735814838756015,
+        "per_class_f1": {
+          "Baseball": 0.8739495798319327,
+          "Basketball": 0.8717948717948718,
+          "Soccer": 0.875
+        },
+        "confusion": [
+          [
+            52,
+            5,
+            1
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            6,
+            3,
+            49
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.4,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 44,
+      "val_loss": 0.30090951919555664,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.8735632183908046,
+        "macro_f1": 0.8735055206092203,
+        "per_class_f1": {
+          "Baseball": 0.8739495798319327,
+          "Basketball": 0.8793103448275863,
+          "Soccer": 0.8672566371681416
+        },
+        "confusion": [
+          [
+            52,
+            4,
+            2
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            6,
+            3,
+            49
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.4,
+        "lr": 0.001,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 16,
+      "val_loss": 0.30484679341316223,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.8793103448275862,
+        "macro_f1": 0.8792925571112749,
+        "per_class_f1": {
+          "Baseball": 0.8813559322033899,
+          "Basketball": 0.8869565217391304,
+          "Soccer": 0.8695652173913043
+        },
+        "confusion": [
+          [
+            52,
+            3,
+            3
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            5,
+            3,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.4,
+        "lr": 0.001,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 22,
+      "val_loss": 0.3011013865470886,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.8735632183908046,
+        "macro_f1": 0.8736428395971506,
+        "per_class_f1": {
+          "Baseball": 0.864406779661017,
+          "Basketball": 0.8869565217391304,
+          "Soccer": 0.8695652173913043
+        },
+        "confusion": [
+          [
+            51,
+            4,
+            3
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            6,
+            2,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.4,
+        "lr": 0.002,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 8,
+      "val_loss": 0.3007203936576843,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.8735632183908046,
+        "macro_f1": 0.8735055206092203,
+        "per_class_f1": {
+          "Baseball": 0.8739495798319327,
+          "Basketball": 0.8793103448275863,
+          "Soccer": 0.8672566371681416
+        },
+        "confusion": [
+          [
+            52,
+            4,
+            2
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            6,
+            3,
+            49
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.4,
+        "lr": 0.002,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 18,
+      "val_loss": 0.2896949350833893,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.8850574712643678,
+        "macro_f1": 0.885001943472708,
+        "per_class_f1": {
+          "Baseball": 0.888888888888889,
+          "Basketball": 0.896551724137931,
+          "Soccer": 0.8695652173913043
+        },
+        "confusion": [
+          [
+            52,
+            4,
+            2
+          ],
+          [
+            1,
+            52,
+            5
+          ],
+          [
+            6,
+            2,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.4,
+        "lr": 0.005,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 5,
+      "val_loss": 0.29800769686698914,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.8735632183908046,
+        "macro_f1": 0.8737937585884645,
+        "per_class_f1": {
+          "Baseball": 0.8717948717948718,
+          "Basketball": 0.8688524590163935,
+          "Soccer": 0.8807339449541284
+        },
+        "confusion": [
+          [
+            51,
+            6,
+            1
+          ],
+          [
+            3,
+            53,
+            2
+          ],
+          [
+            5,
+            5,
+            48
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          16,
+          16
+        ],
+        "dropout": 0.4,
+        "lr": 0.005,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 7,
+      "val_loss": 0.28967979550361633,
+      "parameters": 29827,
+      "validation": {
+        "accuracy": 0.8793103448275862,
+        "macro_f1": 0.8793103448275863,
+        "per_class_f1": {
+          "Baseball": 0.8793103448275863,
+          "Basketball": 0.8793103448275863,
+          "Soccer": 0.8793103448275863
+        },
+        "confusion": [
+          [
+            51,
+            5,
+            2
+          ],
+          [
+            2,
+            51,
+            5
+          ],
+          [
+            5,
+            2,
+            51
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.2,
+        "lr": 0.0005,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 12,
+      "val_loss": 0.28107547760009766,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.8850574712643678,
+        "macro_f1": 0.8851010392239779,
+        "per_class_f1": {
+          "Baseball": 0.8717948717948718,
+          "Basketball": 0.8869565217391304,
+          "Soccer": 0.896551724137931
+        },
+        "confusion": [
+          [
+            51,
+            5,
+            2
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            5,
+            1,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.2,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 19,
+      "val_loss": 0.2812388241291046,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.8850574712643678,
+        "macro_f1": 0.8851343730454131,
+        "per_class_f1": {
+          "Baseball": 0.8813559322033899,
+          "Basketball": 0.8793103448275863,
+          "Soccer": 0.8947368421052632
+        },
+        "confusion": [
+          [
+            52,
+            5,
+            1
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            5,
+            2,
+            51
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.2,
+        "lr": 0.001,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 6,
+      "val_loss": 0.28326311707496643,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.896551724137931,
+        "macro_f1": 0.8966645684809776,
+        "per_class_f1": {
+          "Baseball": 0.8813559322033899,
+          "Basketball": 0.9059829059829059,
+          "Soccer": 0.902654867256637
+        },
+        "confusion": [
+          [
+            52,
+            5,
+            1
+          ],
+          [
+            2,
+            53,
+            3
+          ],
+          [
+            6,
+            1,
+            51
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.2,
+        "lr": 0.001,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 10,
+      "val_loss": 0.29679855704307556,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.8793103448275862,
+        "macro_f1": 0.8792922477133004,
+        "per_class_f1": {
+          "Baseball": 0.8717948717948718,
+          "Basketball": 0.888888888888889,
+          "Soccer": 0.8771929824561403
+        },
+        "confusion": [
+          [
+            51,
+            5,
+            2
+          ],
+          [
+            2,
+            52,
+            4
+          ],
+          [
+            6,
+            2,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.2,
+        "lr": 0.002,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 5,
+      "val_loss": 0.2596759796142578,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.896551724137931,
+        "macro_f1": 0.8964970506199892,
+        "per_class_f1": {
+          "Baseball": 0.8869565217391304,
+          "Basketball": 0.9059829059829059,
+          "Soccer": 0.896551724137931
+        },
+        "confusion": [
+          [
+            51,
+            4,
+            3
+          ],
+          [
+            2,
+            53,
+            3
+          ],
+          [
+            4,
+            2,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.2,
+        "lr": 0.002,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 6,
+      "val_loss": 0.2974928617477417,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.8735632183908046,
+        "macro_f1": 0.8735076905991449,
+        "per_class_f1": {
+          "Baseball": 0.8620689655172413,
+          "Basketball": 0.888888888888889,
+          "Soccer": 0.8695652173913043
+        },
+        "confusion": [
+          [
+            50,
+            5,
+            3
+          ],
+          [
+            2,
+            52,
+            4
+          ],
+          [
+            6,
+            2,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.2,
+        "lr": 0.005,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 3,
+      "val_loss": 0.30746331810951233,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.8620689655172413,
+        "macro_f1": 0.861963745641579,
+        "per_class_f1": {
+          "Baseball": 0.8521739130434783,
+          "Basketball": 0.8688524590163935,
+          "Soccer": 0.8648648648648648
+        },
+        "confusion": [
+          [
+            49,
+            6,
+            3
+          ],
+          [
+            3,
+            53,
+            2
+          ],
+          [
+            5,
+            5,
+            48
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.2,
+        "lr": 0.005,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 5,
+      "val_loss": 0.34710100293159485,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.8505747126436781,
+        "macro_f1": 0.850656814449918,
+        "per_class_f1": {
+          "Baseball": 0.8500000000000001,
+          "Basketball": 0.8448275862068967,
+          "Soccer": 0.8571428571428572
+        },
+        "confusion": [
+          [
+            51,
+            5,
+            2
+          ],
+          [
+            5,
+            49,
+            4
+          ],
+          [
+            6,
+            4,
+            48
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.4,
+        "lr": 0.0005,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 22,
+      "val_loss": 0.29462137818336487,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.8793103448275862,
+        "macro_f1": 0.8794171402540983,
+        "per_class_f1": {
+          "Baseball": 0.864406779661017,
+          "Basketball": 0.888888888888889,
+          "Soccer": 0.8849557522123893
+        },
+        "confusion": [
+          [
+            51,
+            5,
+            2
+          ],
+          [
+            3,
+            52,
+            3
+          ],
+          [
+            6,
+            2,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.4,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 37,
+      "val_loss": 0.31493544578552246,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.8793103448275862,
+        "macro_f1": 0.8792903546939231,
+        "per_class_f1": {
+          "Baseball": 0.8760330578512397,
+          "Basketball": 0.8833333333333333,
+          "Soccer": 0.8785046728971961
+        },
+        "confusion": [
+          [
+            53,
+            5,
+            0
+          ],
+          [
+            3,
+            53,
+            2
+          ],
+          [
+            7,
+            4,
+            47
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.4,
+        "lr": 0.001,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 11,
+      "val_loss": 0.29857656359672546,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.8850574712643678,
+        "macro_f1": 0.8852143145587754,
+        "per_class_f1": {
+          "Baseball": 0.8739495798319327,
+          "Basketball": 0.8869565217391304,
+          "Soccer": 0.8947368421052632
+        },
+        "confusion": [
+          [
+            52,
+            5,
+            1
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            6,
+            1,
+            51
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.4,
+        "lr": 0.001,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 19,
+      "val_loss": 0.33593836426734924,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.867816091954023,
+        "macro_f1": 0.867620503859036,
+        "per_class_f1": {
+          "Baseball": 0.8571428571428572,
+          "Basketball": 0.8833333333333333,
+          "Soccer": 0.8623853211009175
+        },
+        "confusion": [
+          [
+            51,
+            5,
+            2
+          ],
+          [
+            3,
+            53,
+            2
+          ],
+          [
+            7,
+            4,
+            47
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.4,
+        "lr": 0.002,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 7,
+      "val_loss": 0.28875893354415894,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.896551724137931,
+        "macro_f1": 0.8966512309443248,
+        "per_class_f1": {
+          "Baseball": 0.8925619834710743,
+          "Basketball": 0.8947368421052632,
+          "Soccer": 0.902654867256637
+        },
+        "confusion": [
+          [
+            54,
+            4,
+            0
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            6,
+            1,
+            51
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.4,
+        "lr": 0.002,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 11,
+      "val_loss": 0.37293654680252075,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.8563218390804598,
+        "macro_f1": 0.8555030827758102,
+        "per_class_f1": {
+          "Baseball": 0.8571428571428572,
+          "Basketball": 0.8760330578512397,
+          "Soccer": 0.8333333333333334
+        },
+        "confusion": [
+          [
+            51,
+            4,
+            3
+          ],
+          [
+            3,
+            53,
+            2
+          ],
+          [
+            7,
+            6,
+            45
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.4,
+        "lr": 0.005,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 5,
+      "val_loss": 0.29526638984680176,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.8793103448275862,
+        "macro_f1": 0.8792164064891338,
+        "per_class_f1": {
+          "Baseball": 0.8760330578512397,
+          "Basketball": 0.888888888888889,
+          "Soccer": 0.8727272727272727
+        },
+        "confusion": [
+          [
+            53,
+            4,
+            1
+          ],
+          [
+            3,
+            52,
+            3
+          ],
+          [
+            7,
+            3,
+            48
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          32,
+          32,
+          32
+        ],
+        "dropout": 0.4,
+        "lr": 0.005,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 6,
+      "val_loss": 0.34384435415267944,
+      "parameters": 61219,
+      "validation": {
+        "accuracy": 0.867816091954023,
+        "macro_f1": 0.867620503859036,
+        "per_class_f1": {
+          "Baseball": 0.8571428571428572,
+          "Basketball": 0.8833333333333333,
+          "Soccer": 0.8623853211009175
+        },
+        "confusion": [
+          [
+            51,
+            5,
+            2
+          ],
+          [
+            3,
+            53,
+            2
+          ],
+          [
+            7,
+            4,
+            47
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.2,
+        "lr": 0.0005,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 8,
+      "val_loss": 0.2894003093242645,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.8850574712643678,
+        "macro_f1": 0.8850194540058586,
+        "per_class_f1": {
+          "Baseball": 0.8907563025210085,
+          "Basketball": 0.8947368421052632,
+          "Soccer": 0.8695652173913043
+        },
+        "confusion": [
+          [
+            53,
+            3,
+            2
+          ],
+          [
+            2,
+            51,
+            5
+          ],
+          [
+            6,
+            2,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.2,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 14,
+      "val_loss": 0.28178948163986206,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.8735632183908046,
+        "macro_f1": 0.8735076905991449,
+        "per_class_f1": {
+          "Baseball": 0.8620689655172413,
+          "Basketball": 0.888888888888889,
+          "Soccer": 0.8695652173913043
+        },
+        "confusion": [
+          [
+            50,
+            5,
+            3
+          ],
+          [
+            2,
+            52,
+            4
+          ],
+          [
+            6,
+            2,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.2,
+        "lr": 0.001,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 5,
+      "val_loss": 0.30621111392974854,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.8793103448275862,
+        "macro_f1": 0.8797673706764616,
+        "per_class_f1": {
+          "Baseball": 0.888888888888889,
+          "Basketball": 0.890909090909091,
+          "Soccer": 0.8595041322314049
+        },
+        "confusion": [
+          [
+            52,
+            1,
+            5
+          ],
+          [
+            3,
+            49,
+            6
+          ],
+          [
+            4,
+            2,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.2,
+        "lr": 0.001,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 8,
+      "val_loss": 0.29353490471839905,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.8850574712643678,
+        "macro_f1": 0.8849616858237548,
+        "per_class_f1": {
+          "Baseball": 0.8833333333333333,
+          "Basketball": 0.896551724137931,
+          "Soccer": 0.875
+        },
+        "confusion": [
+          [
+            53,
+            4,
+            1
+          ],
+          [
+            2,
+            52,
+            4
+          ],
+          [
+            7,
+            2,
+            49
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.2,
+        "lr": 0.002,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 3,
+      "val_loss": 0.33369147777557373,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.8735632183908046,
+        "macro_f1": 0.8744997927223267,
+        "per_class_f1": {
+          "Baseball": 0.8672566371681416,
+          "Basketball": 0.9107142857142858,
+          "Soccer": 0.8455284552845529
+        },
+        "confusion": [
+          [
+            49,
+            1,
+            8
+          ],
+          [
+            2,
+            51,
+            5
+          ],
+          [
+            4,
+            2,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.2,
+        "lr": 0.002,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 4,
+      "val_loss": 0.29610762000083923,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.8850574712643678,
+        "macro_f1": 0.8850877192982457,
+        "per_class_f1": {
+          "Baseball": 0.8833333333333333,
+          "Basketball": 0.8947368421052632,
+          "Soccer": 0.8771929824561403
+        },
+        "confusion": [
+          [
+            53,
+            3,
+            2
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            6,
+            2,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.2,
+        "lr": 0.005,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 1,
+      "val_loss": 0.3220175802707672,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.867816091954023,
+        "macro_f1": 0.867835361354803,
+        "per_class_f1": {
+          "Baseball": 0.8648648648648648,
+          "Basketball": 0.8983050847457628,
+          "Soccer": 0.8403361344537814
+        },
+        "confusion": [
+          [
+            48,
+            4,
+            6
+          ],
+          [
+            0,
+            53,
+            5
+          ],
+          [
+            5,
+            3,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.2,
+        "lr": 0.005,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 2,
+      "val_loss": 0.31782010197639465,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.8850574712643678,
+        "macro_f1": 0.885124278397314,
+        "per_class_f1": {
+          "Baseball": 0.8727272727272727,
+          "Basketball": 0.9137931034482759,
+          "Soccer": 0.8688524590163935
+        },
+        "confusion": [
+          [
+            48,
+            3,
+            7
+          ],
+          [
+            1,
+            53,
+            4
+          ],
+          [
+            3,
+            2,
+            53
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.4,
+        "lr": 0.0005,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 14,
+      "val_loss": 0.2806781828403473,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.896551724137931,
+        "macro_f1": 0.8965461713587651,
+        "per_class_f1": {
+          "Baseball": 0.888888888888889,
+          "Basketball": 0.9137931034482759,
+          "Soccer": 0.8869565217391304
+        },
+        "confusion": [
+          [
+            52,
+            3,
+            3
+          ],
+          [
+            2,
+            53,
+            3
+          ],
+          [
+            5,
+            2,
+            51
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.4,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 18,
+      "val_loss": 0.27977317571640015,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.896551724137931,
+        "macro_f1": 0.896536212325686,
+        "per_class_f1": {
+          "Baseball": 0.888888888888889,
+          "Basketball": 0.9059829059829059,
+          "Soccer": 0.8947368421052632
+        },
+        "confusion": [
+          [
+            52,
+            4,
+            2
+          ],
+          [
+            2,
+            53,
+            3
+          ],
+          [
+            5,
+            2,
+            51
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.4,
+        "lr": 0.001,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 7,
+      "val_loss": 0.28821438550949097,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.8850574712643678,
+        "macro_f1": 0.8853049306387186,
+        "per_class_f1": {
+          "Baseball": 0.8739495798319327,
+          "Basketball": 0.902654867256637,
+          "Soccer": 0.8793103448275863
+        },
+        "confusion": [
+          [
+            52,
+            3,
+            3
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            6,
+            1,
+            51
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.4,
+        "lr": 0.001,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 11,
+      "val_loss": 0.2924390435218811,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.8793103448275862,
+        "macro_f1": 0.8791423001949318,
+        "per_class_f1": {
+          "Baseball": 0.8596491228070176,
+          "Basketball": 0.9059829059829059,
+          "Soccer": 0.8717948717948718
+        },
+        "confusion": [
+          [
+            49,
+            4,
+            5
+          ],
+          [
+            2,
+            53,
+            3
+          ],
+          [
+            5,
+            2,
+            51
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.4,
+        "lr": 0.002,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 4,
+      "val_loss": 0.3272168040275574,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.8505747126436781,
+        "macro_f1": 0.8499237788513151,
+        "per_class_f1": {
+          "Baseball": 0.848,
+          "Basketball": 0.8869565217391304,
+          "Soccer": 0.8148148148148148
+        },
+        "confusion": [
+          [
+            53,
+            3,
+            2
+          ],
+          [
+            3,
+            51,
+            4
+          ],
+          [
+            11,
+            3,
+            44
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.4,
+        "lr": 0.002,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 5,
+      "val_loss": 0.281240314245224,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.9022988505747126,
+        "macro_f1": 0.9023932478205342,
+        "per_class_f1": {
+          "Baseball": 0.896551724137931,
+          "Basketball": 0.9217391304347825,
+          "Soccer": 0.888888888888889
+        },
+        "confusion": [
+          [
+            52,
+            3,
+            3
+          ],
+          [
+            1,
+            53,
+            4
+          ],
+          [
+            5,
+            1,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.4,
+        "lr": 0.005,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 5,
+      "val_loss": 0.3309299945831299,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.867816091954023,
+        "macro_f1": 0.8677583941724385,
+        "per_class_f1": {
+          "Baseball": 0.8672566371681416,
+          "Basketball": 0.8620689655172413,
+          "Soccer": 0.8739495798319327
+        },
+        "confusion": [
+          [
+            49,
+            6,
+            3
+          ],
+          [
+            2,
+            50,
+            6
+          ],
+          [
+            4,
+            2,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.4,
+        "lr": 0.005,
+        "batch_size": 64,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 4,
+      "val_loss": 0.32965928316116333,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.8850574712643678,
+        "macro_f1": 0.885152352060751,
+        "per_class_f1": {
+          "Baseball": 0.8739495798319327,
+          "Basketball": 0.896551724137931,
+          "Soccer": 0.8849557522123893
+        },
+        "confusion": [
+          [
+            52,
+            3,
+            3
+          ],
+          [
+            4,
+            52,
+            2
+          ],
+          [
+            5,
+            3,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.3,
+        "lr": 0.002,
+        "batch_size": 64,
+        "weight_decay": 0.08
+      },
+      "best_epoch": 8,
+      "val_loss": 0.3295990824699402,
+      "parameters": 139011,
+      "validation": {
+        "accuracy": 0.8735632183908046,
+        "macro_f1": 0.8733480717268485,
+        "per_class_f1": {
+          "Baseball": 0.8695652173913043,
+          "Basketball": 0.8983050847457628,
+          "Soccer": 0.8521739130434783
+        },
+        "confusion": [
+          [
+            50,
+            3,
+            5
+          ],
+          [
+            2,
+            53,
+            3
+          ],
+          [
+            5,
+            4,
+            49
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.3,
+        "lr": 0.002,
+        "batch_size": 64,
+        "weight_decay": 0.08
+      },
+      "best_epoch": 16,
+      "val_loss": 0.5754759311676025,
+      "parameters": 147331,
+      "validation": {
+        "accuracy": 0.8563218390804598,
+        "macro_f1": 0.8564766316704301,
+        "per_class_f1": {
+          "Baseball": 0.8527131782945736,
+          "Basketball": 0.8648648648648648,
+          "Soccer": 0.851851851851852
+        },
+        "confusion": [
+          [
+            55,
+            2,
+            1
+          ],
+          [
+            7,
+            48,
+            3
+          ],
+          [
+            9,
+            3,
+            46
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          96,
+          96,
+          96,
+          96
+        ],
+        "dropout": 0.35,
+        "lr": 0.002,
+        "batch_size": 64,
+        "weight_decay": 0.04
+      },
+      "best_epoch": 4,
+      "val_loss": 0.3340085446834564,
+      "parameters": 205251,
+      "validation": {
+        "accuracy": 0.8735632183908046,
+        "macro_f1": 0.8732530586585425,
+        "per_class_f1": {
+          "Baseball": 0.8672566371681416,
+          "Basketball": 0.8672566371681416,
+          "Soccer": 0.8852459016393444
+        },
+        "confusion": [
+          [
+            49,
+            5,
+            4
+          ],
+          [
+            3,
+            49,
+            6
+          ],
+          [
+            3,
+            1,
+            54
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.2,
+        "lr": 0.0001,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 39,
+      "val_loss": 0.285163015127182,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.8850574712643678,
+        "macro_f1": 0.8850574712643678,
+        "per_class_f1": {
+          "Baseball": 0.8793103448275863,
+          "Basketball": 0.896551724137931,
+          "Soccer": 0.8793103448275863
+        },
+        "confusion": [
+          [
+            51,
+            4,
+            3
+          ],
+          [
+            2,
+            52,
+            4
+          ],
+          [
+            5,
+            2,
+            51
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.2,
+        "lr": 0.01,
+        "batch_size": 32,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 1,
+      "val_loss": 0.3652092516422272,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.8505747126436781,
+        "macro_f1": 0.85030805855813,
+        "per_class_f1": {
+          "Baseball": 0.8672566371681416,
+          "Basketball": 0.8548387096774194,
+          "Soccer": 0.8288288288288289
+        },
+        "confusion": [
+          [
+            49,
+            6,
+            3
+          ],
+          [
+            1,
+            53,
+            4
+          ],
+          [
+            5,
+            7,
+            46
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.2,
+        "lr": 0.002,
+        "batch_size": 16,
+        "weight_decay": 0.01
+      },
+      "best_epoch": 3,
+      "val_loss": 0.32395392656326294,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.8735632183908046,
+        "macro_f1": 0.8745800085800086,
+        "per_class_f1": {
+          "Baseball": 0.8828828828828829,
+          "Basketball": 0.8928571428571429,
+          "Soccer": 0.848
+        },
+        "confusion": [
+          [
+            49,
+            2,
+            7
+          ],
+          [
+            1,
+            50,
+            7
+          ],
+          [
+            3,
+            2,
+            53
+          ]
+        ]
+      }
+    },
+    {
+      "config": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "dropout": 0.2,
+        "lr": 0.002,
+        "batch_size": 32,
+        "weight_decay": 0.15
+      },
+      "best_epoch": 3,
+      "val_loss": 0.3344775438308716,
+      "parameters": 126531,
+      "validation": {
+        "accuracy": 0.867816091954023,
+        "macro_f1": 0.8689557384961325,
+        "per_class_f1": {
+          "Baseball": 0.8672566371681416,
+          "Basketball": 0.9009009009009009,
+          "Soccer": 0.8387096774193549
+        },
+        "confusion": [
+          [
+            49,
+            1,
+            8
+          ],
+          [
+            2,
+            50,
+            6
+          ],
+          [
+            4,
+            2,
+            52
+          ]
+        ]
+      }
+    }
+  ],
+  "selection_rule": "among configurations within 0.01 validation macro-F1 of the best, the fewest parameters",
+  "n_within_tolerance": 6,
+  "selected_config": {
+    "hidden": [
+      32,
+      32,
+      32
+    ],
+    "dropout": 0.2,
+    "lr": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0.01
+  },
+  "selected_epoch": 6,
+  "selected_parameters": 61219,
+  "held_out_test": {
+    "accuracy": 0.9195402298850575,
+    "macro_f1": 0.9194839895686376,
+    "per_class_f1": {
+      "Baseball": 0.9391304347826087,
+      "Basketball": 0.9166666666666667,
+      "Soccer": 0.902654867256637
+    },
+    "confusion": [
+      [
+        54,
+        1,
+        3
+      ],
+      [
+        2,
+        55,
+        1
+      ],
+      [
+        1,
+        6,
+        51
+      ]
+    ]
+  },
+  "note": "Held-out test applies to selected pre-refit model; final submission refits on all rows."
+}
