@@ -245,11 +245,11 @@ The training data is survey responses from students in the course. It is not inc
 
 ## Team and credits
 
-CSC311, University of Toronto, Fall 2026, group project by **Yahyaa Yasin**, **Kate Shen**, and **Billy Chen**.
+CSC311, University of Toronto, Fall 2026, group project by **Yahyaa Yasin** and two others.
 
 - **Yahyaa Yasin:** data pipeline (student-level split, price parsing, feature encoding, TF-IDF), data exploration, the grouped cross-validation and macro-F1 evaluation protocol, the decision tree and softmax regression, an early NumPy neural network, and the result checks.
-- **Kate Shen:** the final neural network and its search, unifying the models onto one split, re-tuning for a fair comparison, cross-validating the network, and much of the report.
-- **Billy Chen:** report.
+- **Person 1:** the final neural network and its search, unifying the models onto one split, re-tuning for a fair comparison, cross-validating the network, and much of the report.
+- **Person 2:** report.
 
 Course: CSC311 Introduction to Machine Learning, instructors Alice Gao and Marina Tawfik.
 
